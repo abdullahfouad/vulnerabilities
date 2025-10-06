@@ -13,7 +13,7 @@ dependencies {
     testImplementation platform('org.junit:junit-bom:5.10.0')
     testImplementation 'org.junit.jupiter:junit-jupiter'
     implementation group: 'com.fasterxml.jackson.core', name: 'jackson-databind', version: '2.9.4'
-    implementation group: 'com.amazonaws', name: 'aws-java-sdk-bundle', version: '1.11.375'
+    implementation group: 'com.amazonaws', name: 'aws-java-sdk-bundle', version: '1.12.792'
     implementation group: 'org.apache.commons', name: 'commons-lang3', version: '3.10'
     implementation 'org.apache.commons:commons-csv:1.4'
 }
